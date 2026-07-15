@@ -1,1 +1,0 @@
-# tugas_UAS_ADS_6
